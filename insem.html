@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Harish | Portfolio</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #f9f9f9;
+      color: #333;
+    }
+
+    header {
+      background-color: #4a90e2;
+      color: white;
+      text-align: center;
+      padding: 2rem 1rem;
+    }
+
+    .about, .projects {
+      padding: 2rem 1rem;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    h1, h2, h3 {
+      margin-bottom: 1rem;
+    }
+
+    .project-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1rem;
+    }
+
+    .project {
+      background: white;
+      padding: 1rem;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      transition: transform 0.2s ease;
+    }
+    .harish {
+        padding: 10px;
+         color: white;
+      text-align: center;
+      background-color: #4a90e2;
+    }
+    .harish:hover {
+        transform: translateY(-5px);
+        
+
+    }
+    .lol{
+        padding: 10px;
+        background-color: rgb(164, 228, 245);
+    }
+    .lok {
+        padding: 10px;
+         background-color: rgb(164, 228, 245);
+    }
+    .lel {
+        padding: 10px;
+        margin: 10px;
+        background-color: rgb(164, 228, 245);
+    }
+    .lel:hover{
+        cursor: pointer;
+    }
+    .lol:hover{
+        cursor: pointer;v
+    }
+    .lok:hover {
+        cursor: pointer;
+    }
+
+    .project:hover {
+      transform: translateY(-5px);
+    }
+
+    footer {
+      background-color: #222;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+    }
+
+    @media (max-width: 600px) {
+      .project-grid {
+        grid-template-columns: 1fr;
+      }
+
+      h1 {
+        font-size: 1.8rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>Harish</h1>
+    <p>Web Developer | Designer | Learner</p>
+  </header>
+
+  <section class="about">
+    <h2>About Me</h2>
+    <p>Hello! I’m Harish, a passionate front-end developer who loves building 
+    clean, responsive, and user-friendly web applications.</p>
+  </section>
+
+  <section class="projects">
+    <h2>My Projects</h2>
+    <div class="harish">
+    <button class="lol">Front end Project</button>
+    <button class="lel">DBMS Project</button>
+    <button class="lok">Hackothon Project</button>
+    </div>
+    <div class="project-grid">
+      <div class="project">
+        <h3>Portfolio Website</h3>
+        <p>A personal portfolio showcasing my projects and skills.</p>
+      </div>
